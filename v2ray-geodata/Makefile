@@ -54,13 +54,13 @@ endef
 define Package/v2ray-geoip/install
 	$(INSTALL_DIR) $(1)/usr/share/v2ray
 	$(INSTALL_DATA) $(PKG_BUILD_DIR)/geoip.dat $(1)/usr/share/v2ray/geoip.dat
-    $(LN) ../v2ray/geoip.dat $(1)/usr/share/v2raya/geoip.dat
+	$(LN) ../v2ray/geoip.dat $(1)/usr/share/v2raya/geoip.dat
 endef
 
 define Package/v2ray-geosite/install
 	$(INSTALL_DIR) $(1)/usr/share/v2ray
 	$(INSTALL_DATA) $(PKG_BUILD_DIR)/geosite.dat $(1)/usr/share/v2ray/geosite.dat
-    $(LN) ../v2ray/geosite.dat $(1)/usr/share/v2raya/geosite.dat
+	$(LN) ../v2ray/geosite.dat $(1)/usr/share/v2raya/geosite.dat
 endef
 
 $(eval $(call BuildPackage,v2ray-geoip))
