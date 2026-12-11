@@ -42,7 +42,7 @@ start_service() {
 
 	append_env "config" "/etc/v2raya"
 	append_env "log_file" "/var/log/v2raya/v2raya.log"
-    append_env "v2ray_assetsdir" "/usr/share/v2ray"
+	append_env "v2ray_assetsdir" "/usr/share/v2ray"
 
 	append_env_arg "config" "address" "0.0.0.0:2017"
 	append_env_arg "config" "ipv6_support" "auto"
